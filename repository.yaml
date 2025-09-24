@@ -1,0 +1,4 @@
+# https://developers.home-assistant.io/docs/add-ons/repository#repository-configuration
+name: Add-on Live Logs Repro
+url: https://github.com/felipecrs/addon-live-logs-repro
+maintainer: Felipe Santos <felipecassiors@gmail.com>
